@@ -1,0 +1,152 @@
+﻿
+> Configure project :app
+WARNING: Accessing value buildConfigFields in variant debug has no effect as the feature buildConfig is disabled.
+WARNING: Accessing value buildConfigFields in variant release has no effect as the feature buildConfig is disabled.
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+
+> Task :app:parseDebugLocalResources FAILED
+.\gradlew.bat : 
+[Fatal Error] activity
+_main.xml:31:36: The 
+entity name must 
+immediately follow 
+the '&' in the entity 
+reference.
+At line:1 char:1
++ .\gradlew.bat 
+assembleDebug 2>&1 | 
+Out-File -FilePath 
+build_output_ui ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([Fatal Err   
+ or] a...tity refe    
+rence.:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+
+> Task :app:processDebugManifest
+
+> Task :app:mergeDebugResources
+C:\Users\MERT\.gradle\caches\8.13\transforms\4bd2c9409792e60400bc92f5eb6678b2\transformed\material-1.13.0\res\values\values.xml:1748:4: Multiple substitutions specified in non-positional format of string resource string/destination_format. Did you mean to add the formatted="false" attribute?
+
+> Task :app:mergeDebugResources FAILED
+
+[Incubating] Problems report is available at: file:///C:/src/projects/wakeup/build/reports/problems/problems-report.html
+
+FAILURE: Build 
+completed with 2 
+failures.
+
+1: Task failed with 
+an exception.
+-----------
+* What went wrong:
+Execution failed for 
+task ':app:parseDebugL
+ocalResources'.
+> A failure occurred 
+while executing com.an
+droid.build.gradle.int
+ernal.res.ParseLibrary
+ResourcesTask$ParseRes
+ourcesRunnable
+   > Failed to parse 
+XML file 'C:\src\proje
+cts\wakeup\app\build\i
+ntermediates\packaged_
+res\debug\packageDebug
+Resources\layout\activ
+ity_main.xml'
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at htt
+ps://help.gradle.org.
+======================
+======================
+======================
+============
+
+2: Task failed with 
+an exception.
+-----------
+* What went wrong:
+Execution failed for 
+task ':app:mergeDebugR
+esources'.
+> A failure occurred 
+while executing com.an
+droid.build.gradle.int
+ernal.res.ResourceComp
+ilerRunnable
+   > Resource 
+compilation failed 
+(Failed to compile 
+resource file: C:\src\
+projects\wakeup\app\sr
+c\main\res\layout\acti
+vity_main.xml: . 
+Cause: javax.xml.strea
+m.XMLStreamException: 
+ParseError at 
+[row,col]:[31,36]
+     Message: The 
+entity name must 
+immediately follow 
+the '&' in the entity 
+reference.). Check 
+logs for more details.
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at htt
+ps://help.gradle.org.
+======================
+======================
+======================
+============
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 4s
+14 actionable tasks: 3 executed, 11 up-to-date

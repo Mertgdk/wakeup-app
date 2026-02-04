@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Legacy Colors (for themes.xml compatibility) -->
+    <color name="primary">#0F0C29</color>
+    <color name="primary_dark">#0F0C29</color>
+    <color name="accent">#00D9FF</color>
+    <color name="alarm_background">#991B1B</color>
+    
+    <!-- Premium Gradient Colors -->
+    <color name="gradient_start">#0F0C29</color> <!-- Dark Blue Purple -->
+    <color name="gradient_mid">#302B63</color> <!-- Deep Purple -->
+    <color name="gradient_end">#24243E</color> <!-- Dark Purple Blue -->
+    
+    <!-- Glassmorphism -->
+    <color name="glass_surface">#33FFFFFF</color> <!-- 20% White -->
+    <color name="glass_border">#4DFFFFFF</color> <!-- 30% White -->
+    <color name="glass_dark">#1AFFFFFF</color> <!-- 10% White -->
+    
+    <!-- Neon Accents -->
+    <color name="neon_blue">#00D9FF</color>
+    <color name="neon_purple">#9D50FF</color>
+    <color name="neon_green">#00FF88</color>
+    <color name="neon_pink">#FF006B</color>
+    <color name="neon_orange">#FF6B00</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B8B8D1</color>
+    <color name="text_tertiary">#6B6B8A</color>
+    
+    <!-- Status Colors -->
+    <color name="status_ready_bg">#1A2B4A</color>
+    <color name="status_ready_text">#6EC6FF</color>
+    <color name="status_active_bg">#1A4D2E</color>
+    <color name="status_active_text">#4ADE80</color>
+    <color name="status_alarm_bg">#991B1B</color>
+    
+    <!-- Button Gradients -->
+    <color name="btn_start_start">#10B981</color>
+    <color name="btn_start_end">#059669</color>
+    <color name="btn_stop_start">#EF4444</color>
+    <color name="btn_stop_end">#DC2626</color>
+    <color name="btn_select_start">#3B82F6</color>
+    <color name="btn_select_end">#2563EB</color>
+    
+    <!-- Alarm Screen Premium Gradient -->
+    <color name="alarm_gradient_start">#991B1B</color> <!-- Dark Red -->
+    <color name="alarm_gradient_mid">#DC2626</color> <!-- Red -->
+    <color name="alarm_gradient_end">#F97316</color> <!-- Orange -->
+    <color name="alarm_button_bg">#FCD34D</color> <!-- Golden Yellow -->
+    
+    <!-- Core -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

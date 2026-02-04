@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background_alarm"
+    tools:context=".AlarmActivity">
+
+    <!-- Pulsing Alarm Icon Container -->
+    <RelativeLayout
+        android:id="@+id/icon_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/text_alarm_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintVertical_chainStyle="packed">
+
+        <!-- Glow Effect Background -->
+        <View
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_centerInParent="true"
+            android:background="@drawable/status_badge_active"
+            android:alpha="0.2" />
+
+        <!-- Main Alarm Icon -->
+        <TextView
+            android:id="@+id/text_alarm_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:text="⏰"
+            android:textSize="140sp"
+            android:elevation="8dp" />
+
+    </RelativeLayout>
+
+    <!-- Main Alarm Title -->
+    <TextView
+        android:id="@+id/text_alarm_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="@string/alarm_title"
+        android:textSize="80sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:letterSpacing="0.05"
+        android:fontFamily="sans-serif-black"
+        android:shadowColor="#80000000"
+        android:shadowDx="0"
+        android:shadowDy="4"
+        android:shadowRadius="8"
+        app:layout_constraintTop_toBottomOf="@id/icon_container"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/text_alarm_subtitle" />
+
+    <!-- Subtitle with Neon Glow Effect -->
+    <TextView
+        android:id="@+id/text_alarm_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/alarm_subtitle"
+        android:textSize="32sp"
+        android:textColor="@color/alarm_button_bg"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.15"
+        android:shadowColor="@color/alarm_button_bg"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="16"
+        app:layout_constraintTop_toBottomOf="@id/text_alarm_title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/button_stop_alarm" />
+
+    <!-- Large Stop Alarm Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_stop_alarm"
+        android:layout_width="320dp"
+        android:layout_height="88dp"
+        android:layout_marginBottom="80dp"
+        android:text="@string/stop_alarm"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/alarm_gradient_start"
+        app:backgroundTint="@color/alarm_button_bg"
+        app:cornerRadius="44dp"
+        android:elevation="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

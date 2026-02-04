@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Wake Up</string>
+
+    <!-- MainActivity -->
+    <string name="select_destination">Hedef Seç</string>
+    <string name="start_tracking">Takibi Başlat</string>
+    <string name="stop_tracking">Takibi Durdur</string>
+    <string name="no_destination_selected">Hedef seçilmedi</string>
+    <string name="destination_format">Hedef: %.4f, %.4f</string>
+    <string name="tracking_status_idle">Hazır</string>
+    <string name="tracking_status_active">Takip aktif</string>
+    <string name="tracking_status_stopped">Takip durduruldu</string>
+
+    <!-- MapActivity -->
+    <string name="confirm_destination">Hedefi Onayla</string>
+    <string name="long_press_instruction">Haritaya uzun basarak hedef belirleyin</string>
+
+    <!-- AlarmActivity -->
+    <string name="alarm_title">UYAN!</string>
+    <string name="alarm_subtitle">İNME ZAMANI</string>
+    <string name="stop_alarm">ALARMINI KAPAT</string>
+
+    <!-- LocationService -->
+    <string name="notification_channel_name">Konum Takibi</string>
+    <string name="notification_channel_description">Hedefe yaklaştığınızda bildirim alın</string>
+    <string name="notification_title">Konum Takip Ediliyor</string>
+    <string name="notification_text_format">Hedefe uzaklık: %dm</string>
+    <string name="notification_text_calculating">Mesafe hesaplanıyor…</string>
+
+    <!-- Permissions -->
+    <string name="permission_location_title">Konum İzni Gerekli</string>
+    <string name="permission_location_message">Hedefe yaklaştığınızda uyandırabilmemiz için konum izni gereklidir.</string>
+    <string name="permission_background_title">Arka Plan Konum İzni</string>
+    <string name="permission_background_message">Ekran kapalıyken de takip yapabilmek için \"Her zaman izin ver\" seçeneğini işaretleyin.</string>
+    <string name="permission_notification_title">Bildirim İzni</string>
+    <string name="permission_notification_message">Size alarm bildirimlerini gösterebilmemiz için bildirim izni gereklidir.</string>
+
+    <!-- Errors -->
+    <string name="error_no_destination">Lütfen önce bir hedef seçin</string>
+    <string name="error_location_permission">Konum izni verilmedi</string>
+    <string name="error_gps_disabled">GPS kapalı, lütfen açın</string>
+
+    <!-- Battery Optimization -->
+    <string name="battery_optimization_title">Pil Optimizasyonu</string>
+    <string name="battery_optimization_message">Arka planda düzgün çalışabilmesi için pil optimizasyonunu kapatmanız önerilir.</string>
+</resources>
